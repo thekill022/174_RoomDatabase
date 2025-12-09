@@ -2,6 +2,7 @@ package com.example.room_database.repository
 
 import android.app.Application
 import android.content.Context
+import com.example.room_database.room.DatabaseSiswa
 
 interface ContainerApp {
     val repositoriSiswa : RepositoriSiswa
