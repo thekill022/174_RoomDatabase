@@ -1,4 +1,4 @@
-package com.example.room_database.viewmodel.provider
+package com.example.room_database.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -20,7 +20,8 @@ class HomeViewModel(private val repositoriSiswa: RepositoriSiswa): ViewModel() {
         .map { HomeUiState(listSiswa = it.toList()) }
         .stateIn(scope = viewModelScope,
             started = SharingStarted.WhileSubscribed(TIMEOUT_MILIS),
-            initialValue = HomeUiState())
+            initialValue = HomeUiState()
+        )
 
     data class HomeUiState(
         val listSiswa: List<Siswa> = listOf()
