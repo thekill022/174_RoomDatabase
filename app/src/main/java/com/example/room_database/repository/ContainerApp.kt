@@ -17,10 +17,7 @@ class ContainerDataApp(private val context : Context) : ContainerApp {
 }
 
 class AplikasiSiswa : Application() {
-    lateinit var container : ContainerApp
-
-    override fun onCreate() {
-        super.onCreate()
-        container = ContainerDataApp(this)
+    val container: ContainerApp by lazy {
+        ContainerDataApp(this)
     }
 }

@@ -10,7 +10,10 @@ import com.example.room_database.viewmodel.HomeViewModel
 object PenyediaViewModel {
     val Factory = viewModelFactory {
         initializer {
-            HomeViewModel(AplikasiSiswa().container.repositoriSiswa)
+            val aplikasi = aplikasiSiswa()
+            HomeViewModel(
+                aplikasi.container.repositoriSiswa
+            )
         }
     }
 }

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">room_database</string>
+    <string name="app_name">Aplikasi Siswa</string>
     <string name="back">Back</string>
     <string name="insert">Tambah Siswa</string>
     <string name="noitem">Tidak ada data Siswa. Tap + untuk menambah data</string>
