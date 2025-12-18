@@ -5,6 +5,7 @@ import androidx.lifecycle.viewmodel.CreationExtras
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.room_database.repository.AplikasiSiswa
+import com.example.room_database.viewmodel.EntryViewModel
 import com.example.room_database.viewmodel.HomeViewModel
 
 object PenyediaViewModel {
@@ -12,6 +13,12 @@ object PenyediaViewModel {
         initializer {
             val aplikasi = aplikasiSiswa()
             HomeViewModel(
+                aplikasi.container.repositoriSiswa
+            )
+        }
+        initializer {
+            val aplikasi = aplikasiSiswa()
+            EntryViewModel(
                 aplikasi.container.repositoriSiswa
             )
         }
