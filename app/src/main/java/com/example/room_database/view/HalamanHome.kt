@@ -94,7 +94,7 @@ fun BodyHome(
 ) {
     Column(
         horizontalAlignment = Alignment.CenterHorizontally,
-        modifier = Modifier
+        modifier = Modifier.padding(top = 60.dp)
     ) {
         if (itemSiswa.isEmpty()) {
             Text(stringResource(id = R.string.noitem),
