@@ -4,6 +4,7 @@ import androidx.lifecycle.SavedStateHandle
 import com.example.room_database.repository.RepositoriSiswa
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.room_database.view.route.DestinasiDetailSiswa
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.filterNotNull
